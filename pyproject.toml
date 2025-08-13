@@ -25,3 +25,7 @@ keywords = ["packaging"]
 classifiers = [
     "Development Status :: 3 - Alpha",
 ]
+
+docs = [
+    "mkdocs-material",
+]
